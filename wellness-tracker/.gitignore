@@ -1,0 +1,7 @@
+# The database is rebuilt from data/wellness_data.csv every time the app starts
+wellness.db
+
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
