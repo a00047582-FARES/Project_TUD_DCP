@@ -7,7 +7,7 @@ I recorded sleep, water, activity and how I felt by hand every day for 21 days (
 
 ## Data dictionary (`data/wellness_data.csv`)
 
-| Column | Type | Units | How I measure it |
+| Column | Type | Units | 
 |---|---|---|---|
 | date | date | YYYY-MM-DD | the day of the row |
 | water_ml | whole number | millilitres | 
