@@ -21,10 +21,10 @@ print("Loaded", len(df), "rows\n")
 print("Average feeling and number of days:")
 print(pd.read_sql("SELECT COUNT(*) AS days, AVG(feeling) AS avg_feeling FROM daily_log", conn), "\n")
 
-print("Days with less than 7 hours sleep (WHERE):")
+print("Days with less than 7 hours sleep:")
 print(pd.read_sql("SELECT date, sleep_hours, feeling FROM daily_log WHERE sleep_hours < 7", conn), "\n")
 
-print("Average feeling by sleep hours (GROUP BY, ORDER BY):")
+print("Average feeling by sleep hours")
 print(pd.read_sql("SELECT sleep_hours, AVG(feeling) AS avg_feeling FROM daily_log "
                   "GROUP BY sleep_hours ORDER BY sleep_hours ", conn))
 conn.close()
